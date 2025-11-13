@@ -1,4 +1,4 @@
-!!NEW!! Raw github user content can now be found at [raw.githubusercontent.com/evan-mclean/newtest.wiki/master/home.md](https://www.google.com)
+!!NEW!! Raw github user content can now be found at [raw.githubcontent.com/evan-mclean/newtest.wiki/master/home.md?content=true](https://www.google.com)
 
 ERROR - content not loaded due to unforeseen errors.
 
